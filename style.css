@@ -1,0 +1,68 @@
+/* Thêm font Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Style của thanh điều hướng */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 35px 20px;
+}
+
+/* Style của các phần từ a trong thanh điều hướng */
+.navbar nav a {
+  margin-left: 40px;
+  margin-right: 40px;
+  text-decoration: none;
+  color: #1b1040;
+  font-weight: 500;
+}
+
+/* Style của thanh điều hướng khi được chọn */
+.navbar nav a.active {
+  background-color: #1b1040;
+  border-radius: 20px;
+  padding: 8px 10px;
+  color: #f1f1f1;
+  font-weight: bold;
+}
+/* Style viền xung quanh thanh điều hướng */
+.navbar-wrapper {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  border: 2px solid;
+  padding: 17px 50px;
+  border-radius: 100px;
+  gap: 8px;
+}
+
+/* Style của Logo */
+.logo {
+    margin-right: 36px;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+/* Độ lớn font chữ */
+html {
+    font-size: 18.5px;
+}
+
+/* Màu nền Website */
+body {
+    background-color: #f1f1f1;
+}
+
+
