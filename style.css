@@ -17,6 +17,7 @@ body {
 .navbar {
   display: flex;
   justify-content: center;
+  align-items: center;
   padding: 35px 20px;
 }
 
@@ -37,13 +38,24 @@ body {
   color: #f1f1f1;
   font-weight: bold;
 }
+
+/* Style của nút Dropdown khi được chọn */
+.navbar nav button.active {
+  background-color: #1b1040;
+  border-radius: 20px;
+  padding: 8px 10px;
+  color: #f1f1f1;
+  font-weight: bold;
+}
+
+
 /* Style viền xung quanh thanh điều hướng */
 .navbar-wrapper {
   display: flex;
   justify-content: center;
   align-content: center;
   border: 2px solid;
-  padding: 17px 50px;
+  padding: 12px 50px;
   border-radius: 100px;
   gap: 8px;
 }
@@ -53,6 +65,8 @@ body {
     margin-right: 36px;
     font-weight: 500;
     margin-top: 6px;
+    text-decoration: none;
+    color: #1b1040;
 }
 
 /* Độ lớn font chữ */
@@ -65,4 +79,57 @@ body {
     background-color: #f1f1f1;
 }
 
+/* Style của Dropdown */
+.dropdown {
+  position: relative;
+  display: inline-flex;
+}
+
+/*Style của nút Dropdown */
+.dropdown-btn {
+  border: none;
+  font-size: 18.5px;
+  font-weight: 500;
+  color: #1b1040;
+  cursor: pointer;
+}
+
+/* Style của ô dropdown */
+.dropdown-content {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  min-width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  display: none;
+  flex-direction: column;
+  padding: 16px 6px;
+  z-index: 100;
+}
+
+/* Style của các thẻ a trong Dropdown */
+.navbar .dropdown-content a {
+  padding: 12px ;
+  text-decoration: none;
+  color: #1b1040;
+  transition: background 0.2s;
+  margin-left: 10px;
+  margin-right: 20px;
+}
+
+/* Style của các thẻ a trong Dropdown khi được chọn */
+.navbar .dropdown-content a.activedr {
+  background: #f1f1f1;
+  font-weight: bold;
+  border-radius: 12px;
+}
+
+
+/* Style của bóng khi di chuột vào Dropdown */
+.dropdown-content a:hover {
+  background: #f1f1f1;
+  border-radius: 12px;
+}
 
