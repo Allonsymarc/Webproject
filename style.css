@@ -12,6 +12,9 @@ body {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
 /* Style của thanh điều hướng */
 .navbar {
@@ -23,11 +26,16 @@ body {
 
 /* Style của các phần từ a trong thanh điều hướng */
 .navbar nav a {
-  margin-left: 40px;
-  margin-right: 40px;
   text-decoration: none;
   color: #1b1040;
   font-weight: 500;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.navbar nav a:hover,
+.navbar nav button:hover {
+  font-weight: bold;
 }
 
 /* Style của thanh điều hướng khi được chọn */
@@ -133,3 +141,622 @@ body {
   border-radius: 12px;
 }
 
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.heading-text1 {
+  padding-top: 100px;
+  padding-left: 70px;
+}
+
+.heading-text1 a {
+  font-size: 54px;
+}
+
+.heading-text1 span {
+  font-size: 79px;
+}
+
+.heading .image-box {
+  width: 590px;
+  height: 450px;
+  margin-top: 90px;
+  border-radius: 20px;
+  margin-right: 20px;
+}
+
+.heading .circle {
+  position: absolute;
+  margin-left: 1155px;
+  margin-top: 82px;
+}
+
+.heading2 {
+  margin-top: 20px;
+  width: 250px;
+}
+
+.heading2:hover {
+  transform: translateY(-6px);
+}
+
+/* Nội dung phần giới thiệu website*/
+.gioithieu {
+  justify-items: center;
+  margin-top: 10px;
+}
+
+.gioithieu .intro {
+  font-size: 57px;
+  padding-top: 100px;
+}
+
+.gioithieu .thanhvien {
+  padding-top: 20px;
+  font-size: 34px;
+}
+
+.anhvaten div {
+  display: inline-flex;
+  justify-items: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.anhvaten img {
+  border-radius: 90px;
+  object-fit: cover;
+  width: 150px;
+  height: 150px;
+  margin-left: 75px;
+  margin-right: 75px;
+  margin-top: 40px;
+}
+
+/* Nội dung phần mục tiêu */
+.loingo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 120px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.loingo .muctieu {
+  background-color: #dce2eb;
+  border-radius: 20px;
+  padding: 20px;
+  color: #1b1040;
+}
+
+.loingo .muctieu a {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.loingo .muctieu p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.loingo .giatri {
+  background-color: #dce2eb;
+  border-radius: 20px;
+  padding: 20px;
+  color: #1b1040;
+}
+
+
+.loingo .giatri a {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.loingo .giatri p {
+  line-height: 1.6;
+  max-width: 240ch;
+  font-size: 16px;
+}
+
+/* Chân Trang */
+.footer {
+  background-color: #1b1040;
+  color: #f1f1f1;
+  padding: 48px 24px;
+  margin-top: 100px;
+  font-size: 16px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-col1 {
+  flex: 1;
+  min-width: 200px;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+
+.footer-col1 a {
+  color: #f1f1f1;
+  font-size: 22px;
+}
+
+.footer-col1 p {
+  color: #8fa4c1;
+  font-size: 16 px;
+  padding-top: 5px;
+}
+
+.footer-col2 {
+  min-width: 200px;
+  line-height: 1.6;
+}
+
+.footer-col2 a,
+.footer-col2 ul {
+  text-decoration: none;
+  list-style: none;
+  color: #8fa4c1;
+}
+
+.footer-col2 a:hover {
+  color: #f1f1f1;
+  transition: 0.2s;
+}
+
+.footer-col3 {
+  line-height: 1.6;
+  padding-right: 30px;
+}
+
+.footer-col3 p {
+  color: #8fa4c1;
+}
+
+.copyright {
+  font-size: 14px;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+  background-color: #1b1045;
+  color: #f1f1f1;
+}
+
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  border: none;
+  background-color: #8fa4c1;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+
+  z-index: 999;
+}
+
+#scrollTopBtn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+#scrollTopBtn:hover {
+  background-color: #6c7a95;
+}
+
+.cnpm {
+  display: flex;
+  position: relative;
+
+}
+
+.cnpm .thenao {
+  padding-left: 100px;
+  padding-top: 120px;
+  color: #1b1040;
+  padding-right: 20px;
+}
+
+.cnpm .thenao span {
+  font-size: 46px;
+}
+
+.cnpm .thenao p {
+  font-size: 68px;
+  max-width: 12ch;
+  font-weight: bold;
+}
+
+.cnpm .thenao a {
+  line-height: 1.6;
+}
+
+.blob {
+  width: 520px;
+  height: 720px;
+  position: relative;
+}
+
+
+
+.main-shape {
+  fill: #8fa4c1;
+}
+ 
+
+.blob {
+  --grad-start: #dddff9;
+  --grad-end: #8fa4c1; 
+}
+
+.anhcnpm {
+  position: absolute;
+  right: 80px;
+  width: 450px;
+  height: 285px;
+  top: 220px;
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+.pattern-wrap {
+  width: fit-content;
+}
+
+.dot-pattern {
+  width: 360px;
+  position: absolute;
+  top: 450px;
+}
+
+
+.dot-a circle {
+  fill: #6c7a95;
+}
+
+.dot-b circle {
+  fill: #8fa4c1;
+}
+
+.dot-c circle {
+  fill: #f1f1f1;
+}
+
+.cacnganh {
+ justify-items: center;
+}
+
+.anhvanganh {
+  justify-items: center;
+  align-items: center;
+}
+
+.cacnganh p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.anhvanganh div {
+  justify-items: center;
+  align-items: center;
+  display: inline-flex;
+  flex-direction: column;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.anhvanganh span {
+  margin-top: 5px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cacnganh img {
+  height: 260px;
+  width: 230px;
+  object-fit: cover;
+  margin-top: 50px;
+  border-radius: 20px;
+}
+
+
+.card span {
+  text-decoration: none;
+  color: #1b1040;
+}
+
+.card:hover div {
+  transform: translateY(-6px);
+}
+
+
+.tenvatruong {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  row-gap: 30px;    
+  column-gap: 16px; 
+  justify-content: center;
+  align-items: center;
+}
+
+.tenvatruong a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #1b1040;
+}
+
+.tenvatruong div {
+  font-size: 12px;
+  justify-items: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.tenvatruong img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.nay:hover div  {
+  transform: translateY(-6px);
+}
+
+.flipdot {
+  transform: scaleX(-1);
+  left: 150px;
+  top: 490px;
+}
+
+.flipblob {
+  transform: scaleX(-1);
+}
+
+.hero {
+  position: relative;
+  display: flex;
+}
+
+
+.courses {
+  position: relative;
+  padding: 100px 0;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  background: #f1f1f1;
+  overflow: hidden;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 280px);
+  justify-content: center;
+  gap: 200px;
+}
+
+.course-card {
+  background: #f1f1f1;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+
+.course-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 25px;
+  text-align: center;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #1b1040;
+}
+
+.card-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1b1040;
+}
+
+#slideshow1,
+#slideshow2,
+#slideshow3,
+#slideshow4 {
+  transition: opacity 1.5s ease;
+}
+
+.holland-test{
+  background:#f1f1f1;
+  padding:60px 20px;
+}
+
+.holland-test .ht-wrapper{
+  max-width:700px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+.holland-test .ht-title{
+  text-align:center;
+  color:#1b1045;
+}
+
+.holland-test .ht-progress-bar{
+  width:100%;
+  height:8px;
+  background:#eee;
+  border-radius:20px;
+  margin:20px 0 30px;
+  overflow:hidden;
+}
+
+.holland-test .ht-progress{
+  height:100%;
+  width:0%;
+  background:#8fa4c1;
+  transition:0.4s;
+}
+
+.holland-test .ht-question-card{
+  background:#f1f1f1;
+  padding:20px;
+  border-radius:20px;
+  animation:htFade 0.3s ease-in-out;
+}
+
+@keyframes htFade{
+  from{opacity:0; transform:translateX(10px);}
+  to{opacity:1; transform:translateX(0);}
+}
+
+.holland-test .ht-option{
+  margin:10px 0;
+  padding:10px 15px;
+  border-radius:15px;
+  background:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.holland-test .ht-option:hover{
+  background:#cfe2f6;
+}
+
+.holland-test .ht-option.active{
+  background:#1b1045;
+  color:white;
+}
+
+.holland-test .ht-buttons{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}
+
+.holland-test button{
+  background:#1b1045;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.holland-test button:hover{
+  background:#8fa4c1;
+}
+
+.holland-test .ht-result{
+  display:none;
+  margin-top:30px;
+  padding:25px;
+  border-radius:20px;
+  background:#cfe2f6;
+  color:#1b1045;
+}
+
+
+.ht-intro {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.ht-intro h2 {
+    margin-bottom: 10px;
+}
+
+.ht-intro p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.ht-rule {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.ht-rule ul {
+    padding-left: 18px;
+}
+
+.ht-rule li {
+    margin-bottom: 6px;
+}
+
+.ht-restart {
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ht-restart:hover {
+    background: #444;
+}
+
+.ht-result {
+    line-height: 1.6;
+}
